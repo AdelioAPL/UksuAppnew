@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uksu - UKS For You</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .logo {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    }
+
+    .logo span {
+        color: #3498db;
+    }
+        </style>
+</head>
+<body>
+    <nav>
+        <div class="container mx-auto flex items-center justify-between py-5 px-10 border border-gray-200 rounded-lg">
+            <a href="/landing/landing.html" class="logo font-bold font-poppins">UK<span>SU</span></a>
+            <div class="space-x-6 font-semibold">
+                <a href="../landing/landing.html" class="hover:text-red-500">Home</a>
+                <a href="../landing/informasi.html" class="hover:text-red-500">Informasi</a>
+                <a href="../landing/about.html" class="hover:text-red-500">About</a>
+            </div>
+            <button class="bg-blue-500 text-white px-4 py-2 hover:text-black rounded-2xl"><a href="../auth/login.php">Login</a></button>
+        </div>
+    </nav>
+
+    <!--Hero -->
+    <section class="px-10 container mx-auto flex justify-between item-center my-10 space-x-6 mb-30">
+        <div class="w-3/6">
+            <h4 class="text-xl font-bold mt-10">UKS FOR YOU</h4>
+            <h3 class="text-5xl font-bold mb-5">Web Aplikasi UKS <br>di device mu!</h3>
+            <p class="text-gray-500 mb-5">Aplikasi untuk mempermudah siswa dalam meminta obat dan membantu admin <br> UKS mengelola stok serta pengambilan obat. Sekarang kalo mau ke UKS simple <br> banget! Gaada lagi lupa stok obat! <br> Gaada lagi lupa catat!</p>
+            <button class="bg-white-500 text-blue-500 px-4 py-2   hover:text-black border rounded-2xl"><a href="../auth/register.php">Belom Punya Akun?</a></button>
+        </div>
+        <img class="w-3/6 h-auto" src="10130.jpg" alt="UKS">
+    </section>
+
+    <!-- NEW SECTION: Obat (placeholder gambar + teks, nanti kamu ganti) -->
+    <section class="px-10 container mx-auto my-20 bg-blue-500 py-12">
+        <div class="mb-8 text-center">
+            <h2 class="text-3xl font-bold text-white">Koleksi Obat UKS</h2>
+            <p class="text-white/80 mt-3">Berikut beberapa contoh obat yang tersedia di UKS.</p>
+        </div>
+
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-white border border-gray-200 rounded-2xl p-5 shadow-sm">
+                <img class="w-full h-48 object-cover rounded-xl mb-4" src="../assets/images/download (13).jpg" alt="Obat 1">
+                <h3 class="font-semibold text-lg">Betadine</h3>
+                <p class="text-gray-500 text-sm mt-2">Obat penting untuk penanganan pada Luka </p>
+            </div>
+
+            <div class="bg-white border border-gray-200 rounded-2xl p-5 shadow-sm">
+                <img class="w-full h-48 object-cover rounded-xl mb-4" src="../assets/images/download (10).jpg" alt="Obat 2">
+                <h3 class="font-semibold text-lg">Promaag</h3>
+                <p class="text-gray-500 text-sm mt-2">Obat yang cocok untuk lambug yang mengalami maag.</p>
+            </div>
+
+            <div class="bg-white border border-gray-200 rounded-2xl p-5 shadow-sm">
+                <img class="w-full h-48 object-cover rounded-xl mb-4" src="../assets/images/download (11).jpg" alt="Obat 3">
+                    <h3 class="font-semibold text-lg">Paracetamol</h3>
+                <p class="text-gray-500 text-sm mt-2">Obat yang cocok untuk mengurangi demam dan nyeri.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="px-10 container mx-auto flex justify-between item-center my-6 space-x-6 mb-40">
+        <div class="w-3/6">
+            <h4 class="text-xl font-bold mt-10">Mudah & Cepat</h4>
+            <h3 class="text-5xl font-bold mb-5">Request Obat UKS Jadi Lebih Praktis</h3>
+            <p class="text-gray-500 mb-5">
+                Siswa bisa mengajukan permintaan obat dengan jelas, sementara admin UKS mengelola stok dan riwayat
+                pengambilan obat secara rapi. Prosesnya lebih tertib, gak ribet, dan minim lupa stok.
+            </p>
+        </div>
+    </section>
+
+
+    <section class="px-10 container mx-auto my-40">
+        <div class="bg-blue-600 rounded-3xl py-10 px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div>
+                <h2 class="text-3xl font-bold text-white">Ingin tahu lebih lanjut?</h2>
+                <p class="text-white/80 mt-3">Klik tombol di bawah untuk membaca informasi lengkap tentang UKSU.</p>
+            </div>
+            <div>
+                <a href="informasi.html" class="inline-flex items-center justify-center bg-white text-blue-700 font-semibold px-6 py-3 rounded-2xl hover:bg-blue-50 transition">
+                    Lihat Informasi
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!--Footer-->
+    <section class="px-10 container mx-auto flex justify-between bg-top bg-no-repeat pb-10" style="background-image: url('footer.png');">
+        <div>
+            <img src="Logo Usaha Kesehatan Sekolah (UKS).png" alt="UKS" class="w-32">
+            <p class="mt-5 text-gray-500">adelio.alvaro141109@gmail.com <br> (+62)5\85174214845 </p>
+        </div>
+        <div>
+            <h4 class="font-bold text-xl mb-4">About Me</h4>
+            <ul vlass="space-y-2">
+                <li><a href="">Profile</a></li>
+                <li><a href="">Instagram</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4 class="font-bold text-xl mb-4">School</h4>
+            <ul vlass="space-y-2">
+                <li><a href="">School Profile</a></li>
+                <li><a href="">Yayasan</a></li>
+            </ul>
+        </div>
+    </section>
+
+
+
+</body>
+</html>

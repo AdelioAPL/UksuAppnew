@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <style>
+        .logo {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    }
+
+    .logo span {
+        color: #3498db;
+    }
+        </style>
+</head>
+<body>
+    <nav>
+        <div class="container mx-auto flex items-center justify-between py-5 px-10 border border-gray-200 rounded-lg">
+            <a href="../landing/landing.html" class="logo font-bold font-poppins">UK<span>SU</span></a>
+            <div class="space-x-6 font-semibold">
+                <a href="../landing/landing.html" class="hover:text-red-500">Home</a>
+                <a href="informasi.html" class="hover:text-red-500">Informasi</a>
+                <a href="about.html" class="hover:text-red-500">About</a>
+            </div>  
+            <button class="bg-blue-500 text-white px-4 py-2 hover:text-black rounded-2xl"><a href="../auth/login.php">Login</a></button>
+        </div>
+    </nav>
+
+    <section dir="rtl" class="px-40 containerFitur mx-auto flex justify-between item-center my-6 space-x-6 space-x-reverse text-right">
+        <div class="w-full">
+            <h4 class="text-xl font-bold mt-10 text-right">Fitur Unggulan UKSU</h4>
+            <h3 class="text-5xl font-bold mb-5 text-right">Kenapa Harus UKSU?</h3>
+            <p class="text-gray-500 mb-5 text-right">
+                UKSU hadir untuk mempermudah siswa mengajukan permintaan obat, sekaligus membantu admin mengelola stok dan riwayat pengambilan obat.
+                Semua tercatat rapi, proses jadi lebih cepat, dan sekolah lebih siap dalam layanan kesehatan.
+            </p>
+        </div>
+
+        <img src="5124556.jpg" alt="Admin" class="w-3/7 h-auto">
+    </section>
+
+    <main class="px-10 container mx-auto py-8">
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 my-10">
+            <div class="rounded-3xl bg-white border border-gray-200 p-6 shadow-sm">
+                <div class="w-12 h-12 rounded-2xl bg-blue-600 text-white flex items-center justify-center font-bold">1</div>
+                <h4 class="mt-4 text-xl font-bold text-gray-900">Request Obat Berbasis Kebutuhan</h4>
+                <p class="mt-2 text-gray-600 text-sm leading-relaxed">Siswa bisa mengajukan obat dengan lebih jelas, sehingga admin tidak bingung saat proses layanan.</p>
+            </div>
+
+            <div class="rounded-3xl bg-white border border-gray-200 p-6 shadow-sm">
+                <div class="w-12 h-12 rounded-2xl bg-blue-600 text-white flex items-center justify-center font-bold">2</div>
+                <h4 class="mt-4 text-xl font-bold text-gray-900">Stok Terkontrol & Riwayat Tercatat</h4>
+                <p class="mt-2 text-gray-600 text-sm leading-relaxed">Admin dapat mengelola ketersediaan obat dan melihat riwayat pengambilan agar tidak terjadi kekeliruan.</p>
+            </div>
+
+            <div class="rounded-3xl bg-white border border-gray-200 p-6 shadow-sm">
+                <div class="w-12 h-12 rounded-2xl bg-blue-600 text-white flex items-center justify-center font-bold">3</div>
+                <h4 class="mt-4 text-xl font-bold text-gray-900">Layanan Lebih Rapi dan Cepat</h4>
+                <p class="mt-2 text-gray-600 text-sm leading-relaxed">Data yang tersusun membuat proses pelayanan di UKS lebih efisien, minim salah catat, dan mudah dipantau.</p>
+            </div>
+        </section>
+
+        <section class="bg-blue-600 rounded-3xl p-8 text-white flex flex-col md:flex-row items-start md:items-center justify-between gap-8 my-30">
+            <div>
+                <h2 class="text-3xl font-bold">Siap mulai pakai UKSU?</h2>
+                <p class="text-white/80 mt-3">Bangun kebiasaan layanan UKS yang lebih tertib melalui sistem request dan pencatatan digital.</p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3">
+                <a href="../auth/register.php" class="bg-white text-blue-700 font-semibold px-6 py-3 rounded-2xl hover:bg-blue-50 transition text-center">Daftar Akun</a>
+                <a href="../auth/login.php" class="bg-transparent border border-white text-white font-semibold px-6 py-3 rounded-2xl hover:bg-white/10 transition text-center">Login</a>
+            </div>
+        </section>
+
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 my-10">
+            <div class="rounded-3xl bg-white border border-gray-200 p-6 shadow-sm">
+                <h3 class="text-2xl font-bold text-gray-900">Alur Singkat Penggunaan</h3>
+                <ol class="mt-4 space-y-3 text-gray-700">
+                    <li class="flex gap-3"><span class="font-bold text-blue-600">•</span> Siswa melakukan request obat sesuai kebutuhan.</li>
+                    <li class="flex gap-3"><span class="font-bold text-blue-600">•</span> Admin memeriksa stok dan mencatat pengambilan.</li>
+                    <li class="flex gap-3"><span class="font-bold text-blue-600">•</span> Riwayat tersimpan untuk memudahkan evaluasi.</li>
+                </ol>
+            </div>
+
+            <div class="rounded-3xl bg-white border border-gray-200 p-6 shadow-sm">
+                <h3 class="text-2xl font-bold text-gray-900">Tips Aman Request Obat</h3>
+                <ul class="mt-4 space-y-3 text-gray-700">
+                    <li class="flex gap-3"><span class="font-bold text-blue-600">✓</span> Isi alasan request dengan singkat dan jelas.</li>
+                    <li class="flex gap-3"><span class="font-bold text-blue-600">✓</span> Pastikan nama obat dan kebutuhan sesuai.</li>
+                    <li class="flex gap-3"><span class="font-bold text-blue-600">✓</span> Simpan bukti/riwayat untuk kebutuhan pelaporan.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+
+        <!--Footer-->
+    <section class="px-10 container mx-auto flex justify-between bg-top bg-no-repeat pb-10" style="background-image: url('footer.png');">
+        <div>
+            <img src="Logo Usaha Kesehatan Sekolah (UKS).png" alt="UKS" class="w-32">
+            <p class="mt-5 text-gray-500">adelio.alvaro141109@gmail.com <br> (+62)5\85174214845 </p>
+        </div>
+        <div>
+            <h4 class="font-bold text-xl mb-4">About Me</h4>
+            <ul vlass="space-y-2">
+                <li><a href="">Profile</a></li>
+                <li><a href="">Instagram</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4 class="font-bold text-xl mb-4">School</h4>
+            <ul vlass="space-y-2">
+                <li><a href="">School Profile</a></li>
+                <li><a href="">Yayasan</a></li>
+            </ul>
+        </div>
+    </section>
+    
+</body>
+</html>

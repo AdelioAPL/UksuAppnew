@@ -1,0 +1,12 @@
+/* Dot merah untuk navbar saat ada notifikasi */
+.navv-dot{
+  display:inline-block;
+  width:10px;
+  height:10px;
+  border-radius:50%;
+  background:#ff3b30; /* merah */
+  margin-left:10px;
+  vertical-align:middle;
+  box-shadow:0 0 0 3px rgba(255,59,48,.15);
+}
+
